@@ -1,0 +1,14 @@
+<prefab version="1.7.0">
+	<group name="instance=MOD/props/assets/props/A14_A12b.xml" pos="-18.3 -0.4 75.6" rot="0.0 0.0 0.0">
+		<body dynamic="true">
+			<voxbox tags="invisible" pos="-0.1 0.569 0.475" rot="-90.0 0.0 0.0" size="6 11 2"/>
+			<voxbox tags="invisible" pos="-0.27 1.687 -0.078" rot="-90.0 0.0 0.0" size="9 1 17"/>
+			<voxbox tags="invisible" pos="0.13 0.645 -0.004" rot="-90.0 0.0 0.0" size="1 1 26">
+				<vox pos="0.052 0.12 1.929" rot="-90.0 -180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="Znak_Roboty" scale="0.035"/>
+				<vox pos="0.052 0.12 1.029" rot="-90.0 -180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="Znak_A12B" scale="0.03501"/>
+				<vox pos="0.064 0.078 -0.074" rot="-90.0 180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="supek_wc" scale="0.101"/>
+			</voxbox>
+		</body>
+	</group>
+</prefab>
+

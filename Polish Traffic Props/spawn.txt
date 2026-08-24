@@ -1,0 +1,24 @@
+MOD/props/assets/props/U-20.xml : Barierki/U-20
+MOD/props/assets/props/U-20a_B-1.xml : Barierki/U-20a z B-1
+MOD/props/assets/props/U-20a.xml : Barierki/U-20a
+MOD/props/assets/props/U-20b.xml : Barierki/U-20b
+MOD/props/assets/props/U-20b_B-1_text.xml : Barierki/U-20b z B-1 i Tekstem
+MOD/props/assets/props/metal-gate2.xml : Barierki/Metalowy płot [Remodel]
+
+MOD/props/assets/props/U-14e.xml : Bariery/Bariera drogowa U-14e - Czerwona
+MOD/props/assets/props/U-14e-w.xml : Bariery/Bariera drogowa U-14e - Biała
+MOD/props/assets/props/bariera_betonowa.xml : Bariery/Bariera betonowa
+ 
+MOD/props/assets/props/U-21ab.xml : Tablice kierujące/U-21 Kierunek </>
+MOD/props/assets/props/U-21ab_basic.xml : Tablice kierujące/U-21 
+MOD/props/assets/props/U-21ab_black.xml : Tablice kierujące/U-21 Czarne Kierunek </>
+MOD/props/assets/props/U-21ab_black_basic.xml : Tablice kierujące/U-21 Czarne
+
+MOD/props/assets/props/U-23.xml : Pachołki/U-23
+MOD/props/assets/props/U-23_guma.xml : Pachołki/U-23 Gumowane
+
+MOD/props/assets/props/trojkat-ostrzegawczy.xml : Inne/Trójkąt ostrzegawczy
+
+MOD/props/assets/props/A14_A12b.xml : Znaki/A-14 i A-12b
+
+MOD/props/assets/props/swiatlo_drogowe.xml : Swiatła/Światło Drogowe

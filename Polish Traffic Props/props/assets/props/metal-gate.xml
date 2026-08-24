@@ -1,0 +1,13 @@
+<prefab version="1.7.0">
+	<group name="instance=MOD/props/assets/props/metal-gate.xml" pos="-3.1 0.086 75.361" rot="0.0 0.0 0.0">
+		<body pos="-2.5 0.0 -0.1" dynamic="true">
+			<voxbox tags="invisible" pos="-2.73 -0.004 0.601" rot="-90.0 0.0 0.0" size="6 11 2"/>
+			<voxbox tags="invisible" pos="2.207 -0.004 0.601" rot="-90.0 0.0 0.0" size="6 11 2"/>
+			<voxbox tags="invisible" pos="-2.528 0.484 0.055" rot="-90.0 0.0 0.0" size="51\ 1 29"/>
+			<vox pos="2.5 0.0 0.1" collide="false" prop="false" file="MOD/props/vox/props/traffic/scaled_props.vox" object="plyta" scale="0.09"/>
+			<vox pos="-2.44 0.0 0.1" collide="false" prop="false" file="MOD/props/vox/props/traffic/scaled_props.vox" object="plyta" scale="0.09"/>
+			<vox pos="0.02 0.1 0.007" collide="false" prop="false" file="MOD/props/vox/props/traffic/scaled_props.vox" object="fence" scale="0.2"/>
+		</body>
+	</group>
+</prefab>
+

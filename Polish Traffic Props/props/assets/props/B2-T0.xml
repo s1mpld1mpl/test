@@ -1,0 +1,13 @@
+<prefab version="1.7.0">
+	<group name="instance=MOD/props/assets/props/B2-T0.xml" pos="-29.9 0.1 73.1" rot="0.0 0.0 0.0">
+		<body pos="-0.8 0.6 -0.1" dynamic="true">
+			<voxbox tags="invisible" pos="-0.325 -0.02 0.575" rot="-90.0 0.0 0.0" size="6 11 2"/>
+			<voxbox tags="invisible" pos="-0.38 1.59 0.075" rot="-90.0 0.0 0.0" size="7 1 10"/>
+			<voxbox tags="invisible" pos="-0.08 0.09 0.075" rot="-90.0 0.0 0.0" size="1 1 15"/>
+			<vox pos="-0.03 1.681 -0.016" rot="0.0 180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="Bzakaz" scale="0.025"/>
+			<vox pos="-0.03 1.981 -0.016" rot="0.0 180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="B2" scale="0.02501"/>
+			<vox pos="-0.036 -0.022 0.026" rot="0.0 -180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="supek_wc" scale="0.10102"/>
+		</body>
+	</group>
+</prefab>
+

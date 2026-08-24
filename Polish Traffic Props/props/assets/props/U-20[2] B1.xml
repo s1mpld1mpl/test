@@ -1,0 +1,16 @@
+<prefab version="1.7.0">
+	<group name="instance=MOD/props/assets/props/U-20[2] B1.xml" pos="-38.3 0.1 73.1" rot="0.0 0.0 0.0">
+		<body dynamic="true">
+			<voxbox tags="invisible" pos="-0.1 0.49 0.475" rot="-90.0 0.0 0.0" size="6 11 2"/>
+			<voxbox tags="invisible" pos="-2.35 0.49 0.475" rot="-90.0 0.0 0.0" size="6 11 2"/>
+			<voxbox tags="invisible" pos="-2.27 1.38 -0.004" rot="-90.0 0.0 0.0" size="26 2 6">
+				<vox pos="0.22 0.078 -0.874" rot="-90.0 180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="supek_U-20" scale="0.10101"/>
+				<vox pos="1.352 0.12 -0.071" rot="-90.0 -180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="U-302" scale="0.1011"/>
+				<vox pos="1.352 0.12 0.37" rot="-90.0 -180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="U-302" scale="0.1011"/>
+				<vox pos="2.464 0.078 -0.874" rot="-90.0 180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="supek_U-20" scale="0.10101"/>
+				<vox pos="1.35 0.181 -0.016" rot="-90.0 180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="Znak_B1" scale="0.025"/>
+			</voxbox>
+		</body>
+	</group>
+</prefab>
+

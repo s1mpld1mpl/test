@@ -1,0 +1,15 @@
+<prefab version="2.0.1">
+	<group pos="-12.8 0.0 65.0" rot="0.0 0.0 0.0">
+		<script file="MOD/props/script/LampScriptSystem.lua">
+			<body dynamic="true">
+				<vox tags='body button interact="Mode : Off" invisible unbreakable' pos="0.007 0.0 0.0" density="100" file="MOD/props/vox/props/traffic/swiatelko.vox" object="bodyz"/>
+				<voxbox tags="invisible unbreakable" pos="-0.09 0.2 -0.05" rot="0.0 0.0 0.0" size="2 2 1"/>
+				<vox tags="light=0.1,1.5 nocull" pos="0.01 0.147 -0.009" rot="0.0 90.0 0.0" file="MOD/props/vox/props/traffic/swiatelko.vox" object="light" scale="0.05">
+					<light tags="flashlight" pos="0.002 0.203 -0.003" rot="0.0 -90.0 0.0" color="0.9 0.7 0.2" scale="30"/>
+				</vox>
+				<vox tags='body button interact="Mode : Off" nocull' pos="0.008 -0.003 -0.001" rot="0.0 90.0 0.0" density="100" file="MOD/props/vox/props/traffic/swiatelko.vox" object="body" scale="0.05"/>
+			</body>
+		</script>
+	</group>
+</prefab>
+

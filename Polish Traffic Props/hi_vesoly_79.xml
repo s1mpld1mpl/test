@@ -1,0 +1,64 @@
+<scene version="2.0.1" shadowVolume="200 100 200">
+	<environment template="sunny" skyboxrot="-45"/>
+	<voxbox pos="-100.0 -0.1 -100.0" size="2000 1 2000"/>
+	<boundary>
+		<vertex pos="-100.0 -100.0"/>
+		<vertex pos="100.0 -100.0"/>
+		<vertex pos="100.0 100.0"/>
+		<vertex pos="-100.0 100.0"/>
+	</boundary>
+	<script file="main.lua"/>
+	<script file="sandbox.lua"/>
+	<instance pos="-0.4 0.286 75.098" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-21ab.xml"/>
+	<instance pos="-0.4 0.286 73.398" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-21ab_basic.xml"/>
+	<instance pos="-0.4 0.286 71.598" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-21ab_plaski.xml"/>
+	<instance pos="-0.4 0.286 69.798" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-21ab_black.xml"/>
+	<instance pos="-0.4 0.286 68.198" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-21ab_black_basic.xml"/>
+	<instance pos="0.898 0.286 74.816" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-23.xml"/>
+	<instance pos="0.898 0.286 73.916" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-23_guma.xml"/>
+	<instance pos="1.898 0.286 75.099" rot="0.0 0.0 0.0" file="MOD/props/assets/props/trojkat-ostrzegawczy.xml"/>
+	<instance pos="-3.1 0.086 75.361" rot="0.0 0.0 0.0" file="MOD/props/assets/props/metal-gate.xml"/>
+	<instance pos="-18.3 -0.4 75.6" rot="0.0 0.0 0.0" file="MOD/props/assets/props/A14_A12b.xml"/>
+	<instance pos="-19.9 -0.4 75.616" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-20b.xml"/>
+	<instance pos="-34.1 -0.484 74.939" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-20a.xml"/>
+	<instance pos="-38.3 -0.4 75.209" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-20a_B-1.xml"/>
+	<instance pos="-42.6 -1.1 75.307" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-20.xml"/>
+	<instance pos="-23.8 -0.4 75.628" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-20b_B-1_text.xml"/>
+	<group name="instance=MOD/props/assets/props/Znak-lewo.xml" pos="-27.5 -0.4 77.2" rot="0.0 0.0 0.0">
+		<body dynamic="true">
+			<voxbox tags="invisible" pos="-1.125 0.58 0.475" rot="-90.0 0.0 0.0" size="6 11 2"/>
+			<voxbox tags="invisible" pos="-1.18 2.19 -0.025" rot="-90.0 0.0 0.0" size="7 1 10"/>
+			<voxbox tags="invisible" pos="-0.88 0.69 -0.025" rot="-90.0 0.0 0.0" size="1 1 15"/>
+			<vox pos="-0.83 2.281 -0.116" rot="0.0 180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="Bzakaz" scale="0.025"/>
+			<vox pos="-0.83 2.581 -0.116" rot="0.0 180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="Znak_B1" scale="0.025"/>
+			<vox pos="-0.836 0.578 -0.074" rot="0.0 -180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="supek_wc" scale="0.10102"/>
+		</body>
+	</group>
+	<group name="instance=MOD/props/assets/props/Znak-lewo.xml" pos="-29.9 -0.4 77.2" rot="0.0 0.0 0.0">
+		<body pos="-0.8 0.6 -0.1" dynamic="true">
+			<voxbox tags="invisible" pos="-0.325 -0.02 0.575" rot="-90.0 0.0 0.0" size="6 11 2"/>
+			<voxbox tags="invisible" pos="-0.38 1.59 0.075" rot="-90.0 0.0 0.0" size="7 1 10"/>
+			<voxbox tags="invisible" pos="-0.08 0.09 0.075" rot="-90.0 0.0 0.0" size="1 1 15"/>
+			<vox pos="-0.03 1.681 -0.016" rot="0.0 180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="Bzakaz" scale="0.025"/>
+			<vox pos="-0.03 1.981 -0.016" rot="0.0 180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="B2" scale="0.02501"/>
+			<vox pos="-0.036 -0.022 0.026" rot="0.0 -180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="supek_wc" scale="0.10102"/>
+		</body>
+	</group>
+	<group name="instance=MOD/props/assets/props/znak-prawo.xml" pos="-14.1 -0.4 77.2" rot="0.0 0.0 0.0">
+		<body dynamic="true">
+			<voxbox tags="invisible" pos="-0.1 0.569 0.52" rot="-90.0 0.0 0.0" size="6 11 2"/>
+			<voxbox tags="invisible" pos="-0.207 2.531 0.001" rot="-90.0 0.0 0.0" size="8 1 8"/>
+			<voxbox tags="invisible" pos="0.13 0.645 -0.004" rot="-90.0 0.0 0.0" size="1 1 26">
+				<vox pos="0.352 0.065 2.529" rot="0.0 -220.0 -90.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="znak1" scale="0.05"/>
+				<vox pos="0.064 0.026 -0.074" rot="-90.0 180.0 0.0" file="MOD/props/vox/props/traffic/scaled_props.vox" object="supek_wc" scale="0.101"/>
+			</voxbox>
+		</body>
+	</group>
+	<vox pos="6.7 -0.75 75.1" rot="0.0 90.0 0.0" file="MOD/props/vox/props/traffic/speed_bump.vox" scale="0.22"/>
+	<instance pos="-5.6 0.0 63.19" rot="0.0 0.0 0.0" file="MOD/props/assets/props/metal-gate2.xml"/>
+	<instance pos="-16.3 0.1 70.9" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-14e.xml"/>
+	<instance pos="-16.3 0.1 71.9" rot="0.0 0.0 0.0" file="MOD/props/assets/props/bariera_betonowa.xml"/>
+	<instance pos="-16.3 0.1 70.0" rot="0.0 0.0 0.0" file="MOD/props/assets/props/U-14e-w.xml"/>
+	<instance pos="-12.8 0.0 65.0" rot="0.0 0.0 0.0" file="MOD/props/assets/props/swiatlo_drogowe.xml"/>
+</scene>
+

@@ -1,0 +1,14 @@
+<prefab version="1.7.0">
+	<group name="instance=MOD/props/assets/props/U-23.xml" pos="0.898 0.286 74.816" rot="0.0 0.0 0.0">
+		<body pos="0.0 0.0 0.0" dynamic="true">
+			<voxbox tags="invisible" pos="-0.241 -0.002 0.269" rot="-90.0 0.0 0.0" size="5 5 1"/>
+			<voxbox tags="invisible" pos="-0.046 0.055 0.049" rot="-90.0 0.0 0.0" size="1 1 8"/>
+			<voxbox tags="invisible" pos="-0.046 0.064 -0.057" rot="-81.0 0.0 0.0" size="1 1 7"/>
+			<voxbox tags="invisible" pos="-0.046 0.064 0.147" rot="-98.0 0.0 0.0" size="1 1 7"/>
+			<voxbox tags="invisible" pos="0.15 0.064 0.053" rot="-98.0 90.0 0.0" size="1 1 7"/>
+			<voxbox tags="invisible" pos="-0.054 0.064 0.053" rot="-81.0 90.0 0.0" size="1 1 7"/>
+			<vox pos="0.0 0.009 0.0" prop="false" file="MOD/props/vox/props/traffic/Pacholek.vox" object="pacholek" scale="0.05"/>
+		</body>
+	</group>
+</prefab>
+

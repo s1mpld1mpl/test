@@ -1,0 +1,14 @@
+<prefab version="1.7.0">
+	<group name="instance=MOD/props/assets/props/trojkat-ostrzegawczy.xml" pos="1.898 0.286 75.099" rot="0.0 0.0 0.0">
+		<body pos="0.0 0.0 0.0" dynamic="true">
+			<voxbox tags="invisible" pos="-0.346 0.007 0.049" rot="-90.0 0.0 0.0" size="7 1 6"/>
+			<voxbox tags="invisible" pos="-0.346 0.001 0.401" rot="180.0 0.0 0.0" size="7 1 8"/>
+			<vox pos="0.0 0.009 0.0" prop="false" file="MOD/props/vox/props/traffic/triangle.vox" object="triangle" scale="0.03"/>
+			<vox pos="0.307 -0.039 -0.201" rot="-16.0 0.0 0.0" prop="false" file="MOD/props/vox/props/traffic/triangle.vox" object="leg" scale="0.03"/>
+			<vox pos="-0.298 -0.039 -0.201" rot="-16.0 0.0 0.0" prop="false" file="MOD/props/vox/props/traffic/triangle.vox" object="leg" scale="0.03"/>
+			<vox pos="0.31 -0.039 0.198" rot="-16.0 -180.0 0.0" prop="false" file="MOD/props/vox/props/traffic/triangle.vox" object="leg" scale="0.03"/>
+			<vox pos="-0.295 -0.039 0.198" rot="-16.0 -180.0 0.0" prop="false" file="MOD/props/vox/props/traffic/triangle.vox" object="leg" scale="0.03"/>
+		</body>
+	</group>
+</prefab>
+

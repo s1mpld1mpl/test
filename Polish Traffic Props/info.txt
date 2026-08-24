@@ -1,0 +1,6 @@
+version = 2
+preview = multi_preview.png
+name = Polish Traffic Props
+author = Airsoft.Trooper (Vesoly79)
+description = Pack of Polish traffic props
+tags = Spawn, Content, Asset, Multiplayer

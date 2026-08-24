@@ -1,0 +1,18 @@
+<prefab version="2.0.1">
+	<group name="instance=MOD/props/assets/props/traffic/euroblitzer_pol.xml" pos="0.3 0.0 0.0" rot="0.0 0.0 0.0">
+		<group>
+			<script file="MOD/props/script/euroblitzer.lua">
+				<body dynamic="true">
+					<vox tags='body button interact="Mode : Off" invisible' pos="0.007 0.0 0.0" density="100" file="MOD/props/vox/props/traffic/euroblitzer_pol.vox" object="body">
+						<vox tags='body button interact="Mode : Off" nocull' pos="0.001 -0.003 -0.001" rot="0.0 90.0 0.0" density="100" file="MOD/props/vox/props/traffic/swiatelko.vox" object="body" scale="0.05"/>
+					</vox>
+					<vox tags="light=0.1,1.5 invisible" pos="0.007 0.202 0.039" file="MOD/props/vox/props/traffic/euroblitzer_pol.vox" object="light">
+						<light tags="flashlight" pos="0.0 0.148 -0.05" color="0.9 0.7 0.2" scale="30"/>
+						<vox tags="light=0.1,1.5 nocull" pos="0.003 -0.055 -0.048" rot="0.0 90.0 0.0" file="MOD/props/vox/props/traffic/swiatelko.vox" object="light" scale="0.05"/>
+					</vox>
+				</body>
+			</script>
+		</group>
+	</group>
+</prefab>
+
